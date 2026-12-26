@@ -3,14 +3,6 @@
     "BTCUSDT": {
       "candles": [
         {
-          "time": 1793650500000,
-          "open": 76891.2,
-          "high": 77200.0,
-          "low": 76891.2,
-          "close": 76997.0,
-          "volume": 1361.752
-        },
-        {
           "time": 1793654100000,
           "open": 76840.8,
           "high": 76920.2,
@@ -2001,21 +1993,21 @@
           "low": 49283.7,
           "close": 49312.9,
           "volume": 820.048
+        },
+        {
+          "time": 1798312500000,
+          "open": 49458.9,
+          "high": 49527.4,
+          "low": 49439.6,
+          "close": 49446.6,
+          "volume": 849.299
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "ETHUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 2250.01,
-          "high": 2261.27,
-          "low": 2249.6,
-          "close": 2252.16,
-          "volume": 30905.311
-        },
         {
           "time": 1793654100000,
           "open": 2251.98,
@@ -4007,21 +3999,21 @@
           "low": 1574.6,
           "close": 1575.8,
           "volume": 16973.342
+        },
+        {
+          "time": 1798312500000,
+          "open": 1578.11,
+          "high": 1581.41,
+          "low": 1578.11,
+          "close": 1579.21,
+          "volume": 13165.061
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "SOLUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 91.63,
-          "high": 92.09,
-          "low": 91.51,
-          "close": 91.76,
-          "volume": 253647.42
-        },
         {
           "time": 1793654100000,
           "open": 91.7,
@@ -6013,21 +6005,21 @@
           "low": 60.06,
           "close": 60.1,
           "volume": 37455.19
+        },
+        {
+          "time": 1798312500000,
+          "open": 60.18,
+          "high": 60.3,
+          "low": 60.16,
+          "close": 60.22,
+          "volume": 68285.24
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "BNBUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 697.31,
-          "high": 699.66,
-          "low": 697.31,
-          "close": 698.23,
-          "volume": 3956.59
-        },
         {
           "time": 1793654100000,
           "open": 696.85,
@@ -8019,21 +8011,21 @@
           "low": 466.26,
           "close": 466.46,
           "volume": 990.44
+        },
+        {
+          "time": 1798312500000,
+          "open": 467.19,
+          "high": 467.82,
+          "low": 467.15,
+          "close": 467.37,
+          "volume": 849.18
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "XRPUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 1.25,
-          "high": 1.255,
-          "low": 1.2497,
-          "close": 1.2503,
-          "volume": 4675377.8
-        },
         {
           "time": 1793654100000,
           "open": 1.2488,
@@ -10025,21 +10017,21 @@
           "low": 0.8039,
           "close": 0.8047,
           "volume": 1479151.4
+        },
+        {
+          "time": 1798312500000,
+          "open": 0.8065,
+          "high": 0.8078,
+          "low": 0.806,
+          "close": 0.8067,
+          "volume": 863100.6
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "DOGEUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 0.07381,
-          "high": 0.07421,
-          "low": 0.0738,
-          "close": 0.07398,
-          "volume": 39126945.0
-        },
         {
           "time": 1793654100000,
           "open": 0.07395,
@@ -12031,21 +12023,21 @@
           "low": 0.04925,
           "close": 0.04929,
           "volume": 10715572.0
+        },
+        {
+          "time": 1798312500000,
+          "open": 0.04914,
+          "high": 0.04925,
+          "low": 0.04912,
+          "close": 0.04919,
+          "volume": 21093183.0
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "AVAXUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 8.34,
-          "high": 8.397,
-          "low": 8.335,
-          "close": 8.372,
-          "volume": 155884.0
-        },
         {
           "time": 1793654100000,
           "open": 8.364,
@@ -14037,21 +14029,21 @@
           "low": 5.713,
           "close": 5.735,
           "volume": 103648.0
+        },
+        {
+          "time": 1798312500000,
+          "open": 5.748,
+          "high": 5.756,
+          "low": 5.744,
+          "close": 5.75,
+          "volume": 33621.0
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     },
     "LINKUSDT": {
       "candles": [
-        {
-          "time": 1793650500000,
-          "open": 11.073,
-          "high": 11.154,
-          "low": 11.072,
-          "close": 11.099,
-          "volume": 86205.88
-        },
         {
           "time": 1793654100000,
           "open": 11.069,
@@ -16043,10 +16035,18 @@
           "low": 7.815,
           "close": 7.827,
           "volume": 32599.19
+        },
+        {
+          "time": 1798312500000,
+          "open": 7.832,
+          "high": 7.846,
+          "low": 7.829,
+          "close": 7.84,
+          "volume": 21380.36
         }
       ],
       "pending": null,
-      "last_processed": 1798296300000
+      "last_processed": 1798312500000
     }
   }
 }
